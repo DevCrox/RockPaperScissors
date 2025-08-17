@@ -5,10 +5,15 @@
     --fourth-color: rgb(0, 0, 0);
     --box-shadow: #3e6d3e;
     --hover-color: #4eaa7fe6;
+    --elements-color: #67a767;
 }
 
 * {
     background-color: var(--primary-color);
+}
+
+html {
+    padding: 20px;
 }
 
 h1 {
@@ -28,7 +33,9 @@ h2 {
 }
 
 
-p {
+.rules-container p,
+#playerPickEmoji, 
+#computerPickEmoji  {
     color: var(--fourth-color);
     background-color: var(--secondary-color); /* 0,3 */
     padding: 20px 12px;
@@ -59,7 +66,7 @@ select {
     padding: 10px 15px;
     font-size: 16px;
     border: 2px solid #125214;
-    background-color: var(--secondary-color);
+    background-color: var(--elements-color);
     border-radius: 8px;
     cursor: pointer;
     box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
@@ -75,7 +82,7 @@ option {
 }
 
 .game-container {
-    background-color: #67a767;
+    background-color: var(--secondary-color);
     display: flex;
     justify-content: space-between;
     margin: 0 20px;
@@ -100,12 +107,46 @@ option {
     padding: 10px 28px;
     font-size: 16px;
     border: 2px solid #125214;
-    background-color: var(--secondary-color);
+    background-color: var(--elements-color);
     border-radius: 8px;
     box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
     margin: 0;
 }
 
 .game-container h3 {
-    background-color: #67a767;
+    background-color: var(--secondary-color);
+}
+
+#playerPickEmoji, #computerPickEmoji {
+    text-align: center;
+    font-size: 64px;
+    padding: 10px;
+    margin: 0;
+    background-color: var(--elements-color);
+}
+
+.windisplay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--secondary-color);/* 0,3 */
+    margin: 10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.windisplay h3 {
+    background-color: inherit;
+    font-size: 20px;
+    font-weight: 900;
+    text-align: end;
+}
+
+.WinTitle {
+    background-color: inherit;
+}
+
+.playerPick, .computerPick {
+    text-decoration: underline;
 }

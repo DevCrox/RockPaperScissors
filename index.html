@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js"></script>
 </head>
 <body>
     <h1>Rock Paper Scissors</h1>
@@ -16,7 +15,11 @@
         <p>Paper beats Rock (paper covers rock). 📜 > 🪨</p>
     </div>
     <h2>Game:</h2>
-    <h3 class="displayWinner">Winner:</h3>
+    <div class="windisplay">
+        <h3 class="WinTitle">🏆 Winner:</h3>
+        <h3 id="displayWinner"></h3>
+    </div>
+
     <div class="game-container">
         <div class="playerSide">
             <h3 class="playerPick">Player Pick</h3>
@@ -28,21 +31,18 @@
             </select>
 
         </div>
-
-        <div class="playerChoice">
-
-        </div>
-        <div class="computerChoice">
-
-        </div>
+        
+        <p id="playerPickEmoji"></p>
+        <p id="computerPickEmoji"></p>
         
         <div class="computerSide">
             <h3 class="computerPick">Computer Pick</h3>
-            <p>...Choosing...</p>
+            <p id="computerChoice">...Choosing...</p>
         </div>
         
-
+        
     </div>
-
+    
 </body>
 </html>
+<script src="script.js"></script>
