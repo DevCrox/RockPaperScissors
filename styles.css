@@ -1,0 +1,111 @@
+:root {
+    --primary-color: #8FC0A9;
+    --secondary-color: #3ca373 ;
+    --third-color: #FAF3DD;
+    --fourth-color: rgb(0, 0, 0);
+    --box-shadow: #3e6d3e;
+    --hover-color: #4eaa7fe6;
+}
+
+* {
+    background-color: var(--primary-color);
+}
+
+h1 {
+    text-decoration: underline;
+    text-align: center;
+    color: #033501;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+
+h2 {
+    text-decoration: underline;
+    color: #075228;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+
+p {
+    color: var(--fourth-color);
+    background-color: var(--secondary-color); /* 0,3 */
+    padding: 20px 12px;
+    border-radius: 10px;
+    font-size: 20px;
+    box-shadow: 5px 5px 5px var(--box-shadow);
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.rules-container :hover {
+    cursor: pointer;
+    /*transform: scale(1.05);*/
+    transform: translateY(-4px);
+    box-shadow: 8px 8px 15px var(--box-shadow);
+    background-color: var(--hover-color);
+}
+
+.rules-container {
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+select {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #125214;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+select:hover {
+  background-color: var(--hover-color);
+}
+
+option {
+    background-color: var(--hover-color);
+    border-radius: 8px;
+}
+
+.game-container {
+    background-color: #67a767;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+    padding: 15px;
+}
+
+.displayWinner {
+    text-align: center;
+}
+
+.playerSide, .computerSide {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: inherit;
+}
+
+
+
+.computerSide p {
+    padding: 10px 28px;
+    font-size: 16px;
+    border: 2px solid #125214;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    margin: 0;
+}
+
+.game-container h3 {
+    background-color: #67a767;
+}
