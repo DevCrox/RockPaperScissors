@@ -8,18 +8,17 @@
 </head>
 <body>
     <h1>Rock Paper Scissors</h1>
-    <h2>Rules:</h2>
-    <div class="rules-container">
-        <p>Rock beats Scissors (rock crushes scissors). 🪨 > ✂️</p>
-        <p>Scissors beats Paper (scissors cut paper). ✂️ > 📜</p>
-        <p>Paper beats Rock (paper covers rock). 📜 > 🪨</p>
-    </div>
     <h2>Game:</h2>
     <div class="windisplay">
-        <h3 class="WinTitle">🏆 Winner:</h3>
-        <h3 id="displayWinner"></h3>
-    </div>
+        <p id="playerScore">0</p>
+        <div>
+            <h3 class="WinTitle">🏆 Winner:</h3>
+            <h3 id="displayWinner"></h3>
+        </div>
 
+        <p id="computerScore">0</p>
+    </div>
+    
     <div class="game-container">
         <div class="playerSide">
             <h3 class="playerPick">Player Pick</h3>
@@ -29,7 +28,7 @@
                 <option value="paper">📜 Paper</option>
                 <option value="scissors">✂️ Scissors</option>
             </select>
-
+            
         </div>
         
         <p id="playerPickEmoji"></p>
@@ -42,7 +41,21 @@
         
         
     </div>
+    <h2>Rules:</h2>
+    <div class="rules-container">
+        <p>Rock beats Scissors (rock crushes scissors). 🪨 > ✂️</p>
+        <p>Scissors beats Paper (scissors cut paper). ✂️ > 📜</p>
+        <p>Paper beats Rock (paper covers rock). 📜 > 🪨</p>
+    </div>
     
+    <div id="resultModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <button id="playAgainBtn">Play Again</button>
+        </div>
+    </div>
+
 </body>
 </html>
 <script src="script.js"></script>

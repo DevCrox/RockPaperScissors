@@ -14,6 +14,8 @@
 
 html {
     padding: 20px;
+    display: flex;
+    flex: 1;
 }
 
 h1 {
@@ -127,16 +129,22 @@ option {
 
 .windisplay {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    gap: 10px;
     background-color: var(--secondary-color);/* 0,3 */
     margin: 10px 20px;
     border-radius: 10px;
     font-size: 20px;
 }
 
-.windisplay h3 {
+.windisplay div {
+    display: flex;
+    gap: 10px;
+    background-color: inherit;
+}
+
+
+.windisplay div h3 {
     background-color: inherit;
     font-size: 20px;
     font-weight: 900;
@@ -149,4 +157,67 @@ option {
 
 .playerPick, .computerPick {
     text-decoration: underline;
+}
+
+#playerScore, #computerScore {
+    background-color: inherit;
+    font-size: 26px;
+    padding: 0 24px;
+}
+
+/* Modal background */
+.modal {
+    display: none; /* hidden by default */
+    position: fixed; 
+    z-index: 1000; /* on top of everything */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.5); /* semi-transparent background */
+}
+
+/* Modal box */
+.modal-content {
+    background-color: var(--primary-color);
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Close button */
+.close {
+    color: var(--fourth-color);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: var(--hover-color);
+}
+
+.modal button {
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: var(--elements-color);
+    color: var(--fourth-color);
+}
+
+.modal button:hover {
+    background-color: var(--hover-color);
+}
+
+.modal.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
